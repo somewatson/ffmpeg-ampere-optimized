@@ -95,31 +95,31 @@ PSNR (Peak Signal-to-Noise Ratio) measures reconstruction quality.
 | Image | Codec | Time (s) | Size (KB) | PSNR (dB) | FPS |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Generic | libx264 | 51.84 | 26,092 | 41.36 | 286.00 |
-| **Optimized** | **libx264** | **50.93** | **26,092** | **41.36** | **286.00** |
+| **Optimized** | **libx264** | **50.93** | **26,092** | **41.36** | **291.11** |
 | Generic | libx265 | 312.62 | 17,268 | 39.44 | 46.00 |
-| **Optimized** | **libx265** | **253.01** | **17,420** | **39.36** | **57.00** |
+| **Optimized** | **libx265** | **253.01** | **17,420** | **39.36** | **56.84** |
 | Generic | libsvtav1 | 36.62 | 29,188 | 41.94 | 412.00 |
-| **Optimized** | **libsvtav1** | **28.82** | **29,232** | **41.95** | **515.00** |
+| **Optimized** | **libsvtav1** | **28.82** | **29,232** | **41.95** | **523.51** |
 
 **Standard Mode Performance Improvement:**
-- **libx264**: 1.00% faster (Speedup: 0.91s)
-- **libx265**: 19.00% faster (Speedup: 59.61s)
-- **libsvtav1**: 21.00% faster (Speedup: 7.80s)
+- **libx264**: 1.76% faster (Speedup: 0.91s)
+- **libx265**: 19.07% faster (Speedup: 59.61s)
+- **libsvtav1**: 21.30% faster (Speedup: 7.80s)
 
 ### Chunked Mode (Parallelism)
 | Image | Codec | Time (s) | Size (KB) | PSNR (dB) | FPS |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Generic | libx264 | 20.58 | 26,116 | 41.36 | 280.00 |
-| **Optimized** | **libx264** | **18.34** | **26,116** | **41.36** | **279.25** |
+| **Optimized** | **libx264** | **18.34** | **26,116** | **41.36** | **314.20** |
 | Generic | libx265 | 99.44 | 17,288 | 39.44 | 44.50 |
-| **Optimized** | **libx265** | **77.57** | **17,440** | **39.36** | **56.00** |
+| **Optimized** | **libx265** | **77.57** | **17,440** | **39.36** | **57.05** |
 | Generic | libsvtav1 | 15.82 | 29,224 | 41.94 | 391.75 |
-| **Optimized** | **libsvtav1** | **13.57** | **29,244** | **41.95** | **475.50** |
+| **Optimized** | **libsvtav1** | **13.57** | **29,244** | **41.95** | **456.70** |
 
 **Chunked Mode Performance Improvement:**
-- **libx264**: 10.00% faster (Speedup: 2.24s)
-- **libx265**: 21.00% faster (Speedup: 21.87s)
-- **libsvtav1**: 14.00% faster (Speedup: 2.25s)
+- **libx264**: 10.88% faster (Speedup: 2.24s)
+- **libx265**: 21.99% faster (Speedup: 21.87s)
+- **libsvtav1**: 14.22% faster (Speedup: 2.25s)
 
 ## Optimizations applied
 - **Target CPU**: `-mcpu=neoverse-n1` (Optimized for the Ampere Neoverse-N1 architecture)
